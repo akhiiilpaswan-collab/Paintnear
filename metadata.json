@@ -1,0 +1,6 @@
+{
+  "name": "PaintNear",
+  "description": "Book Trusted Painters Near You. Compare quotes, see real before & after work, track your job live, and pay only when you're satisfied.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
